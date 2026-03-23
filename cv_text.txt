@@ -1,0 +1,49 @@
+Srinu Yarramsetty 
+LinkedIn: https://www.linkedin.com/in/srinu-yarramsetty         Email: srinuyarramsetty57@gmail.com 
+GitHub:    https://github.com/srinu3092                             Mobile:+91-7780103092 
+  
+SKILLS 
+• Languages: C++, C, Python, Java, JavaScript 
+• Frameworks: HTML and CSS 
+• Tools/Platforms: MySQL, Power BI 
+• Core CS: Data Structures & Algorithms, Operating System, Database Management Systems 
+• Soft Skills: Problem-Solving, Team Player, Project Management, Adaptability 
+ 
+PROJECTS 
+VoltMart- Full-Stack E-Commerce Platform :GITHUB:                Jan – Feb 2026 
+• Built a decoupled full-stack e-commerce application using React (Vite SPA) and Django REST Framework, 
+implementing modular backend architecture and RESTful APIs with JWT authentication. 
+• Engineered dynamic state management (Context API), optimized API integration, and ensured data integrity 
+through database normalization and Stripe checkout refactoring. 
+• Tech: React.js, Django, Python, PostgreSQL/SQLite, StripeAPI, Git. 
+ 
+Smart-Expense-Tracker:GITHUB:                                                                                        Nov – Dec 2025 
+• Developed a containerized full-stack expense tracking application using React (frontend) and Python-based 
+backend services. 
+• Designed and deployed multi-container architecture using Docker and Docker Compose for consistent 
+development and production environments 
+• Tech: React.js, Python, Docker, Docker Compose, CI/CD, Git, GitHub 
+TRAINING 
+Summer Training | Lovely Professional University                  Jun – Jul 2025 
+• Designed and developed a fully functional Quiz Application using Java Swing, focusing on clean UI design 
+and smooth user interaction. 
+• Implemented core Java concepts including OOP, event handling, layout management, and 
+component-based UI development. 
+• Integrated features such as dynamic question loading, timer support, score calculation, and result display to 
+enhance the user experience. 
+• Utilized Java Swing, AWT, and Java Collections to build an interactive and efficient desktop 
+application. 
+• Gained hands-on experience in GUI development, application structuring, debugging, and code 
+optimization. 
+CERTIFICATES 
+• A Hands-On Java Maestro | Certificate                  Jun– Jul 2025 
+• Unrevealing Basic python Towards AI/ML by Cse Pathshala | Certificate    Mar 2024 
+• Responsive Web Design by Free Code Camp | Certificate     Oct 2023 
+ACHIEVEMENTS 
+• Solving 50+ LeetCode problems, resulting in a 20% improvement in DSA concepts.         Jan 2025 - Present 
+• Secured a 3-Star Rating on “Code-A-Hunt”, reflecting strong skills in algorithms, data structures, and competitive 
+programming  Feb-2024 
+EDUCATION 
+Lovely Professional University  Punjab, India • Bachelor of Technology - Computer Science and Engineering; CGPA: 6.45          Since Aug 2023 
+• Sri Chaitanya      Guntur, Andhra Pradesh Intermediate; Percentage: 89           Apr 2021 - Mar 2023 
+Sri Chaitanya Techno School         Sattenapalle, Andhra Pradesh • Matriculation; Percentage: 94           Apr 2020 - Mar 2021 
